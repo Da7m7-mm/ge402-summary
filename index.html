@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>GE 402 – Complete Exam Summary</title>
+<meta name="claude:search" content="A dense printable study summary for an engineering project management course (GE 402). It covers organization structures, life cycle, scheduling with bar charts, AON and precedence networks, PERT, risk, resource leveling and allocation, budgeting, cash flow, earned value and crashing, with every formula, solved examples and a past final exam answer key. Laid out as a two-column cheat sheet.">
+<style>
+@page { size: A4; margin: 6mm 6mm 7mm 6mm; @bottom-center { content: counter(page); font-size: 7pt; } }
+* { box-sizing: border-box; }
+body { font-family: "Liberation Sans Narrow", "Arial Narrow", sans-serif; font-size: 8.05pt; line-height: 1.19; color:#111; margin:0; }
+.top { text-align:center; border-bottom:1.5px solid #123; padding-bottom:2px; margin-bottom:3px; }
+.top h1 { font-size: 13pt; margin:0; color:#123; }
+.top div { font-size:7.6pt; color:#333; }
+.cols { column-count: 2; column-gap: 4.5mm; column-rule: 0.5px solid #bbb; }
+h2 { font-size: 9.3pt; background:#123; color:#fff; padding:1px 4px; margin:4px 0 2px; break-after: avoid; }
+h3 { font-size: 8.6pt; color:#123; margin:3px 0 1px; border-bottom:0.5px solid #9ab; break-after: avoid; }
+p { margin: 1px 0; }
+ul { margin: 0 0 1px 0; padding-left: 11px; }
+li { margin: 0; }
+tr { break-inside: avoid; }
+table { border-collapse: collapse; width:100%; margin: 2px 0; break-inside: avoid; font-size: 7.7pt; }
+th, td { border: 0.5px solid #888; padding: 0.5px 2.5px; vertical-align: top; }
+th { background:#dde6ef; }
+.f { background:#fff6d6; border:0.5px solid #d9b54a; padding:1px 3px; margin:2px 0; break-inside: avoid; }
+.t { background:#fde8e8; border-left:2.5px solid #c0392b; padding:1px 3px; margin:2px 0; break-inside: avoid; }
+.ex { background:#eaf4ea; border-left:2.5px solid #2e7d32; padding:1px 3px; margin:2px 0; break-inside: avoid; }
+b.k { color:#a01; }
+.small { font-size:7.4pt; }
+.avoid { break-inside: avoid; }
+code { font-family: "Liberation Mono", monospace; font-size: 7.6pt; }
+@media screen { body { max-width: 1240px; margin: 0 auto; padding: 12px; font-size: 13px; line-height: 1.4; } table { font-size: 12px; } }
+@media screen and (max-width: 760px) { .cols { column-count: 1; } .top h1 { font-size: 18px; } }
+</style></head><body>
+<div class="top"><h1>GE 402 – Management of Engineering Projects · Complete Exam Summary (Lectures 1–15 + Past Final 1447H)</h1>
+<div>Grading: Midterm 1 25% · Midterm 2 25% · Tutorial 10% · Final 40% &nbsp;|&nbsp; Textbook: Meredith et al., <i>Project Management in Practice</i> 5e (Wiley) · Hinze, <i>Construction Planning &amp; Scheduling</i> 4e &nbsp;|&nbsp; <span style="background:#fff6d6">yellow = formula</span> <span style="background:#fde8e8">red = trap</span> <span style="background:#eaf4ea">green = solved example</span></div></div>
+<div class="cols">
+
+<h2>1 · INTRODUCTION (L1)</h2>
+<p><b>Project</b> = set of tasks related to a planned objective. <b>PMI:</b> “a <u>temporary</u> endeavor undertaken to create a <u>unique</u> product, service or result.” Also: one-shot, time-limited, goal-directed undertaking needing varied skills/resources.</p>
+<p><b>5 characteristics:</b> unique purpose · temporary · requires resources · primary sponsor/customer · involves uncertainty.</p>
+<p><b>Management functions:</b> Planning (what to do) · Organizing (arrangements/implementation) · Staffing (right people) · Leading/Directing (instructions) · Controlling/Monitoring (progress vs plan, remedy). <i>Motivating</i> is also considered a function.</p>
+<p><b>Levels:</b> <b>Top</b> (max authority: MD, GM, President, CEO) · <b>Middle</b> (department heads; execute top-level plans/policies) · <b>Low/Supervisory</b> (supervisors, clerks; limited authority; pass instructions to workers, report to middle). Top → more <i>planning &amp; conceptual</i>; low → more <i>control &amp; technical</i>.</p>
+<p><b>Project management</b> = application of knowledge, skills, tools &amp; techniques to project activities to meet requirements. Involves Planning, Organizing, Staffing, Directing, Controlling. <b>Major constraints: Time, Cost, Performance</b> of end product.</p>
+<p><b>Main PM activities:</b> Planning (objectives, resources, WBS, organization) → Scheduling (activities, start/end times, network) → Controlling (monitor, compare, revise, act).</p>
+<p><b>Project manager</b> = overall responsibility for initiation, planning, design, execution, monitoring, controlling, closure.</p>
+<p><b>PMI:</b> founded 1969, not-for-profit, Newtown Square, Pennsylvania; standards, research, certification. <b>3Ms:</b> Money · Materials &amp; Machines · Manpower.</p>
+<p><b>Stakeholders:</b> sponsor, owner, PM, customer/user, functional managers, performing organization, PM team, contractors, suppliers/vendors, government &amp; media.</p>
+<p><b>Critical success factors:</b> Scope, Cost, Time, Quality (+ Goodwill, Safety). <b>6 success measures:</b> Schedule · Scope · <b>Budget (often most important)</b> · Quality · Team satisfaction · Customer satisfaction.</p>
+
+<h2>2 · ORGANIZATIONAL STRUCTURES (L2)</h2>
+<p>Org structure defines relationships among members &amp; with external environment; authority shown in an <b>organization chart</b>. Objective: relate <b>the work · the people · the workplace(s)</b>. Defined <i>within the firm</i> (staff duties) and <i>with other firms</i> (number of orgs, relationships, when each is involved). QHSE = Quality, Health, Safety, Environment.</p>
+<table><tr><th>Type</th><th>Key idea</th></tr>
+<tr><td><b>Functional</b></td><td>Hierarchical; each employee has <b>one clear superior</b>; grouped by specialization, managed by an expert in that area.</td></tr>
+<tr><td><b>Project</b></td><td>PM has <b>full authority</b> to assign priorities, apply resources, direct work. Temporary; uses specialists from whole company; PM coordinates, monitors schedule &amp; cost.</td></tr>
+<tr><td><b>Matrix</b></td><td>PM <b>shares responsibility</b> with functional managers; each staff member belongs to <b>2 organizations</b> (functional + project). Types: <b>Strong</b> (PM stronger), <b>Weak</b> (functional mgr stronger, PM ≈ coordinator), <b>Balanced</b>.</td></tr></table>
+<p><b>Project org works best when:</b> specific goal &amp; deadline · unique/unfamiliar job · complex interrelated tasks needing special skills · temporary but critical · cuts across organizational lines.</p>
+<p><b>Main participants:</b> Owner (+construction manager) · Contractor (general, subs, suppliers) · Designer (consultant, A/E).</p>
+<table class="small"><tr><th>Contract structure</th><th>Description</th><th>Advantages</th><th>Disadvantages</th></tr>
+<tr><td><b>Traditional</b></td><td>Owner hires A/E for plans/specs, then a general contractor builds (with subs); A/E oversees construction for owner. Moderate projects.</td><td>Widely accepted; lump-sum cost known before award; minimal owner involvement; time cut by phased construction.</td><td>Design lacks construction expertise; <b>longest</b> design-construct time; owner/designer adversarial with GC; change orders → disputes, cost.</td></tr>
+<tr><td><b>Owner-Builder</b></td><td>Owner acts as GC; responsible for design &amp; construction (may subcontract), keeps <b>centralized decisions / maximum control</b>.</td><td>Justified for large, constant volume of work; can use any technique; PM separable from operations.</td><td>More time; quality hard to control; hard to get finance (lenders refuse).</td></tr>
+<tr><td><b>Turnkey</b></td><td>Owner delegates <b>all</b> design + construction to one contractor per owner's performance specs. Opposite of owner-builder.</td><td>One contract; minimal coordination; good for <b>unknowledgeable owner</b>; phased construction; construction expertise in design; change orders easy.</td><td>Cost usually unknown before construction; fixed price may hurt quality; owner may not be informed of problems.</td></tr>
+<tr><td><b>Professional CM</b></td><td>Specialist CM firm integrates planning, design, construction from the start; recommends, proposes alternatives, monitors, coordinates procurement.</td><td>Construction skills at all stages, no owner–designer conflict; independent evaluation; full-time coordination; <b>minimum</b> time (phasing); price competition; value engineering.</td><td>Much of CM's paid services not competitively bid; open-ended → risk of unanticipated cost increases.</td></tr></table>
+
+<h2>3 · PROJECT LIFE CYCLE (L3)</h2>
+<p><b>Participants:</b> those who <i>work on</i> the project directly (team, consultants, contractors, subs) or <i>influence</i> it directly (internal stakeholders, sponsor, customer); listed in the <b>PM hierarchy</b> (who reports to whom; no generic standard, similar within an industry).</p>
+<p><b>4 phases:</b> (1) Initiation/Concept (2) Planning (3) Execution (incl. monitoring &amp; controlling) (4) Transfer/Closure.</p>
+<ul>
+<li><b>Initiation:</b> define scope, purpose, objectives, resources, deliverables, timescales, structure → <b>Business Case</b> (several solutions + cost/benefit each) → <b>Feasibility Study</b> (feasible, acceptable risk) → <b>Terms of Reference</b> → appoint team → <b>Phase Review</b>.</li>
+<li><b>Project Charter:</b> summarized version of project plan; signed by sponsor, owner/client, PM, program manager; may need negotiation; once signed can't change without all parties; basis for full plan. <b>7 sections:</b> Purpose (business case) · Objectives · Overview · Schedules (WBS) · Personnel &amp; Stakeholders · Risk Management · Evaluation methods.</li>
+<li><b>Planning:</b> detailed Project Plan → Resource, Financial, Quality, Risk, Acceptance plans → Phase Review.</li>
+<li><b>Execution:</b> team produces deliverables; PM does Time, Cost, Quality, Change, Risk, Issue, Acceptance, Communications management.</li>
+<li><b>Closure:</b> after customer acceptance + phase review → Project Closure Report → release resources, hand over, inform stakeholders. <b>Evaluation</b> = Post-Implementation Review (were Business Case benefits realized? lessons learned).</li></ul>
+
+<h2>4 · TIME MANAGEMENT, WBS &amp; BAR CHARTS (L4)</h2>
+<p><b>6 steps:</b> 1 Defining activities (→ <b>WBS</b>) · 2 Sequencing · 3 Resource estimating · 4 Duration &amp; effort estimation (then find CP) · 5 Schedule development (software e.g. MS Project; Gantt) · 6 Schedule control (update for changes).</p>
+<p><b>WBS (PMBOK):</b> “a deliverable-oriented hierarchical decomposition of the work to be executed by the project team.” Top level = final deliverable/project → sub-deliverables → <b>work packages</b> (list of tasks/to-dos).</p>
+<p><b>Activity</b> = single work step with recognizable start/end, needs time &amp; resources. <b>Event</b> = point in time when an activity completes. Predecessor = before; successor = after. Overlap activities to reduce time.</p>
+<p><b>Planning</b> = <i>what</i> (+how, where, by whom). <b>Scheduling</b> = <i>when</i>: relationships, durations, start/finish times. Purpose: all activities planned, order accounted for, durations recorded, overall time developed. Considers: how long, when each starts/ends, resource use, bottlenecks. Done before start (identify tasks, estimate durations, allocate resources); revised via milestones.</p>
+<div class="f"><b>Duration</b> D = Quantity ÷ (Production rate × No. of crews) &nbsp; or &nbsp; D = Quantity × Unit-rate (time per unit). Crew-hours = Qty ÷ (qty/crew-hr × crews). Estimation: expert judgment or quantitative/historical data.</div>
+<p><b>Techniques:</b> Bar charts &amp; linked bar charts · Network (AOA, AON, Precedence) · Line of Balance · Time-location diagram.</p>
+<p><b>Bar (Gantt) chart</b> – Henry Gantt; bars vs time scale; most common. <b>Uses:</b> order of activities, start/finish, labor/equipment needs, material delivery, explain to all, forecast cash flow, control during execution; planned vs actual (shaded progress, dashed “today” line). <b>Advantages:</b> rapid status, simple (no training). <b>Shortcomings:</b> cumbersome with many activities · hard to forecast effect of changes · no indication where to focus · ineffective for shortening.</p>
+<p><b>Critical path</b> = longest sequence; must finish on time. <b>Critical activity</b> = on CP; delay → project delay. <b>CP in bar chart:</b> start with last activity, vertical line from its start (i-node); activities whose ends (j) touch it are critical; repeat to time 0.</p>
+<div class="ex"><b>L4-P1:</b> A4, B6(A), C7(B), D3(C), E3, F4(A,E) → 20 wk, CP A-B-C-D. <b>P2:</b> 6-day week (Sat–Thu): working = 8 days, calendar = 9 (Friday counted); critical A, B, F.</div>
+
+<h2>5 · TIME-SCALED NETWORK &amp; AON / CPM (L5)</h2>
+<p><b>Constraints on logic:</b> physical, resource, productivity, safety, financial, environmental, management, contractual, regulatory. <b>Excessive constraints:</b> reduce flexibility, lengthen duration, increase cost, confuse logic.</p>
+<p><b>Time-scaled network</b> = extension of bar chart; activity = line (length = duration from ES to EF); vertical lines = dependence; <b>float = horizontal dashed lines</b>. Adv: daily resource needs / conflict detection; financial management. Disadv: manual, costly to update; dependencies less obvious than AON.</p>
+<p><b>CPM:</b> deterministic single duration; identifies controlling chains. Variants: <b>AOA</b> (arrows; needs dummies) and <b>AON</b> (boxes + links; <b>no dummies</b>; most common).</p>
+<p><b>8 steps:</b> define → order → relationships/diagram → quantities &amp; durations → resources &amp; costs → early/late times → floats &amp; CP → schedule dates. <b>Activity types:</b> production, procurement, management. <b>Ordering:</b> what precedes? follows? concurrent?</p>
+<div class="f">
+<b>Forward pass</b> (L→R): ES = max(EF of predecessors) at merge; EF = ES + D.<br>
+<b>Backward pass</b> (R→L): LF = min(LS of successors) at burst; LS = LF − D. Project LF = project EF (unless target given).<br>
+<b>TF</b> = LS − ES = LF − EF (path float, shared along path) &nbsp;·&nbsp; <b>FF</b><sub>i</sub> = min(ES<sub>j</sub>) − EF<sub>i</sub> (owned by activity; FF ≤ TF).<br>
+Critical: TF = 0 (ES = LS, EF = LF); continuous path start→end; longest path.</div>
+<p><b>Subcritical paths:</b> group by path float, order inside group by ES, order groups by float (smallest first = “near critical”).</p>
+<p><b>AON rules:</b> left→right, horizontal; link length meaningless; arrowheads optional; <b>no looping</b>; crossovers allowed; every activity preceded by start or another; no gaps/dangling; each has a successor except last; unique codes. <b>Network adv:</b> shows precedence &amp; interdependencies, CP, “what-if”. <b>Disadv:</b> assumes unlimited resources; hard on large projects.</p>
+<p class="t"><b>Trap:</b> if project deadline ≠ computed EF (last activity has float), add an end milestone; FF = TF for last activity; <b>CP = path with minimum TF</b> (may be &gt; 0). Calendar schedule: number working days from 1, skip weekends/holidays.</p>
+<div class="ex"><b>L5 Market survey:</b> 11 wk, CP A-C-D-G-H; B TF=FF=2, E,F 1. <b>P2:</b> 18 d, CP A-D-F-I-J; TF/FF: B 6/1, C 1/0, E 5/0, G 5/5, H 2/2. <b>P1 AON:</b> 29 d, CP D-C-R-B-F (A TF4, S 8, E 1). <b>P2 AON:</b> 30 d, CP A-D-F-G-I; H TF2 near-critical; B,E TF3; C TF12 (most float). <b>P3:</b> 15 wk, CP A-C-E-G-H; B,D TF1, F TF6.</div>
+
+<h2>6 · PRECEDENCE DIAGRAMMING (L6)</h2>
+<p>Extension of AON with 4 relationships + <b>lag</b> (±/0). Successor <i>lags</i>, predecessor <i>leads</i>. Basic CPM = FS with lag 0. Lag complicates scheduling; used only where effect is substantial.</p>
+<p><b>FS:</b> start depends on finish (excavate → pour footing). <b>SS:</b> can't start before predecessor starts. <b>FF:</b> finish together (backfill &amp; position flagpole). <b>SF</b> (rare): j can't finish until i starts (shift handover; new pipeline before shutting old). <b>ZZ = SS,FF</b> combined (e.g. ZZ 5,6). SF lags in series add (4+6 = 10).</p>
+<div class="f">
+<table><tr><th>Link</th><th>Forward: ES<sub>j</sub> ≥</th><th>Backward: LF<sub>i</sub> ≤</th><th>FF<sub>i</sub> term</th></tr>
+<tr><td>FS</td><td>EF<sub>i</sub> + FS</td><td>LS<sub>j</sub> − FS</td><td>ES<sub>j</sub> − EF<sub>i</sub> − FS</td></tr>
+<tr><td>SS</td><td>ES<sub>i</sub> + SS</td><td>LS<sub>j</sub> − SS + D<sub>i</sub></td><td>ES<sub>j</sub> − ES<sub>i</sub> − SS</td></tr>
+<tr><td>FF</td><td>EF<sub>i</sub> + FF − D<sub>j</sub></td><td>LF<sub>j</sub> − FF</td><td>EF<sub>j</sub> − EF<sub>i</sub> − FF</td></tr>
+<tr><td>SF</td><td>ES<sub>i</sub> + SF − D<sub>j</sub></td><td>LF<sub>j</sub> − SF + D<sub>i</sub></td><td>EF<sub>j</sub> − ES<sub>i</sub> − SF</td></tr></table>
+ES<sub>j</sub> = <b>Max</b>(initial time 0, all terms); EF = ES + D. LF<sub>i</sub> = <b>Min</b>(terminal time, all terms); LS = LF − D. FF<sub>i</sub> = Min(all terms). TF = LS − ES.</div>
+<p class="t"><b>Trap:</b> always include “initial time = 0” in the Max (FF/SF formulas can give negative ES). If terminal time (deadline) &gt; computed finish, all CP activities have equal positive TF → CP = least TF.</p>
+<div class="ex"><b>L6-P1</b> (deadline 30, finish 27): A 0-8, B 3-15, C 9-13, D 15-21, E 21-27, F 15-27; TF A,B,D,E,F = 3, C = 5 → CP A-B-D-E &amp; A-B-D-F. <b>P3:</b> 16 d, CP A-C-E-F; B TF9, D TF9 FF9.</div>
+<p><b>Hammock activity:</b> spans between two activities, no duration of its own (consumes time/resources); ES/LS from start activity, EF/LF from end activity. <b>Milestone:</b> important intermediate reference point in time (customer-imposed or PM targets); distinctive shape.</p>
+
+<h2>7 · RISK MANAGEMENT (L7)</h2>
+<p><b>Risk</b> = possibility of something bad in future; probability = chance it occurs; causes: economic, technical, financial changes; affects duration, cost, scope, quality. Negative = <b>Threat</b> (lose key resource); positive = <b>Opportunity</b> (new productive tool). <b>Known</b> risks → risk response plan; <b>Unknown</b> (disasters) → disaster recovery plan.</p>
+<p><b>PMBOK:</b> “systematic process of identifying, analyzing, and responding to project risks.” <b>6 steps:</b> (1) Planning → Risk Management Plan (why, what, how mitigated, who, when, how much) (2) Identification (3) Qualitative analysis (4) Quantitative analysis (5) Response planning (6) Monitoring &amp; control (reassess, corrective actions, change requests, update plans).</p>
+<p><b>Identification:</b> “risk is a function of project uniqueness and team experience”; sources: charter, contract, past issues, team, constraints, assumptions, estimates. 4 causes: Requirements, Constraints, Assumptions, Conditions. Iterative. <b>Tools:</b> Brainstorming · <b>Delphi</b> (anonymous expert questionnaire, rounds → consensus, avoids bias) · Interviewing · <b>SWOT</b> (internal risks from org strengths/weaknesses).</p>
+<div class="f"><b>Qualitative</b> (simplest, most common): 3–5 point scale; <b>Rating = Probability × Impact</b> (e.g. 4×3 = 12) → risk matrix → prioritize.<br>
+<b>Quantitative:</b> Risk = P × I. <b>EMV = Σ P × I</b> (impact + for gain, − for loss). Tools: EMV, Decision tree (read L→R; decision node □, chance node ●; EMV per branch, add decision cost), Simulation (Monte Carlo, distributions).</div>
+<div class="ex"><b>P1:</b> 0.1(−5000)+0.5(−8000)+0.35(10000) = <b>−1000 SR</b>. <b>P2:</b> Prototype: −100k + 0.7(500k) + 0.3(−50k) = <b>235k</b>; No prototype: 0 + 0.2(500k) + 0.8(−250k) = <b>−100k</b> → prototype. <b>P3:</b> 0.25×[0.25(−20k)+0.5(−45k)+0.25(−10k)] = <b>−7500 SR</b>.</div>
+<table class="small"><tr><th>Response</th><th>Meaning / examples</th></tr>
+<tr><td><b>Avoidance</b></td><td>Early; change plan/design to eliminate; clarify requirements; hire experienced staff.</td></tr>
+<tr><td><b>Transference</b></td><td>Shift consequences to another party (risk doesn't disappear; costs a premium): subcontract the activity, or keep the work but transfer finance: <b>insurance</b>, fixed-price contract.</td></tr>
+<tr><td><b>Mitigation</b></td><td>Reduce probability and/or impact <i>before</i> it occurs: add activities, simplify, more tests, prototypes/simulations.</td></tr>
+<tr><td><b>Acceptance</b></td><td>No feasible action or small risk. Passive = no action; Active = <b>contingency plan</b>.</td></tr></table>
+<p><b>Risk register</b> columns: ID, category, description, consequence, probability, impact, rating, action, <b>owner</b>, residual risk.</p>
+
+<h2>8 · PERT (L8)</h2>
+<p>Late 1950s. PERT: US Navy + Booz-Allen Hamilton + Lockheed — <b>probabilistic</b>, 3 estimates, for unfamiliar work (R&amp;D), <b>time target</b> priority. CPM: DuPont — <b>deterministic</b>, familiar work (construction), <b>cost</b> priority. O = optimistic, M = most likely (mode), P = pessimistic (excl. catastrophes). Activity time ~ <b>Beta</b> distribution (skewed); project time ~ <b>Normal</b> (sum on CP; activities independent).</p>
+<div class="f">
+<b>T<sub>e</sub> = (O + 4M + P)/6</b> &nbsp; σ² = ((P − O)/k)² with <b>k = 6</b> (99.7%), <b>3.2</b> (95%), <b>2.3</b> (90%).<br>
+Exact Beta(a,b): μ = a/(a+b); σ² = ab/[(a+b)²(a+b+1)] (≈ Normal when a,b ≥ 10).<br>
+μ<sub>project</sub> = ΣT<sub>e</sub> on CP; σ²<sub>project</sub> = Σσ² on CP; σ = √Σσ².<br>
+<b>P(T ≤ T<sub>s</sub>) = Φ(z), z = (T<sub>s</sub> − μ)/σ</b> · P(T &gt; x) = 1 − Φ(z) · P(a&lt;T&lt;b) = Φ(z<sub>b</sub>) − Φ(z<sub>a</sub>)<br>
+Deadline for probability p: <b>T<sub>s</sub> = μ + z<sub>p</sub>σ</b> (z<sub>0.84</sub>≈1.0, z<sub>0.85</sub>=1.04, z<sub>0.90</sub>=1.28, z<sub>0.95</sub>=1.645, z<sub>0.975</sub>=1.96). Φ(−z) = 1 − Φ(z).</div>
+<p class="small">k = 6 assumes 99.7% of outcomes lie between O and P (P−O = 6σ); estimates at 95%/90% are more realistic. PERT steps: T<sub>e</sub> &amp; σ² per activity → CP (longest by T<sub>e</sub>) → μ, σ → z → Φ (Excel NORM.S.DIST / NORM.S.INV or table).</p>
+<div class="ex"><b>P1/P2</b> (99.7%): CP A-B-D-G-H, μ = 47, σ² = 7.39, σ = 2.72 → P(T≤50) = Φ(1.10) = <b>86.4%</b>; 95% → 47 + 1.645×2.72 = 51.5 ≈ <b>52 d</b>. <b>P3</b> (95%): CP B-C-E-G, μ = 45, σ² = 105.47, σ = 10.26 → P(≤40) = Φ(−0.49) = 31.2%; P(&gt;50) = 31.2%; P(40–52) = 0.752 − 0.313 = 43.9%; 85% → 45 + 1.04×10.26 ≈ <b>56 d</b>. <b>Homework</b> (k = 6): T<sub>e</sub> A2 B4 C3 D1 E6 F5 G7; CP B-E-G, μ = 17, σ² = 1+4+4 = 9, σ = 3 → P(≤14) = Φ(−1) = 15.9%; P(≤20) = 84.1% (P(&gt;20) = 15.9%); 84% → 17 + 1×3 = <b>20 d</b>; E by day 9: μ = 10, σ² = 5 → Φ(−0.45) = 32.7%.</div>
+
+<h2>9 · RESOURCE LEVELING (L9)</h2>
+<p><b>Leveling (smoothing)</b> reduces peaks &amp; valleys of resource usage; demand ≤ availability; <b>sufficient total resources</b> and <b>project duration not allowed to increase</b>. Done by delaying/advancing non-critical activities and/or extending durations. Uses <b>time-scaled network / bar chart</b> (time framework). ΣR constant; ΣR² decreases as profile levels. Histogram = resource loading diagram; cumulative curve (S-curve) for planning/control &amp; preliminary allocation.</p>
+<div class="f">
+DR<sub>A</sub> = T/D = ΣR/D (average daily requirement) · <b>I<sub>C</sub> = DR<sub>A</sub>/A<sub>max</sub></b> (criticality index) · <b>Eff = (DR<sub>A</sub>)² × D</b> = ideal (minimum) ΣR² for a perfectly level profile · SUM = ΣR<sub>j</sub>². <br>I<sub>C</sub> ≪ 1 non-constraining; ≈1 or &gt;1 → delays beyond CP duration expected; higher = more critical resource.</div>
+<p><b>Burgess:</b> (1) list activities in precedence order with D, ES, float (2) start with <b>last</b> activity, place it period-by-period for lowest ΣR²; ties → schedule <b>as late as possible</b> (3) hold it, repeat for next-to-last (4) continue to first = one cycle (5) repeat cycles until no reduction; <b>only moves to the right (later)</b> (6) if resource critical, try another precedence ordering (7) choose best (8) final adjustments. <b>Shortcomings:</b> resource buildup at end; not optimal (only by chance); many alternative orders needed → impractical.</p>
+<p><b>Estimated method:</b> ES time-scaled diagram → resource loading per period → reschedule non-critical activities to minimize ΣR² → repeat until minimum.</p>
+<div class="ex"><b>Burgess ex:</b> ΣR² 747 (H+1) → 729 (G+1) → 727 → 723 → 715. <b>Estimated:</b> 743 → 717 → <b>703</b>. <b>P6:</b> ΣR = 97, D = 20 → DR<sub>A</sub> = 4.85, Eff = 470.45; leveled to 5 workers/day; I<sub>C</sub> = 4.85/5 = 0.97. <b>P5:</b> ES ΣR² 220 → trial 1: 212 → trial 2: <b>210</b> (final = lowest ΣR²).</div>
+
+<h2>10 · LIMITED RESOURCE ALLOCATION (L10)</h2>
+<p><b>Allocation (constrained-resource scheduling):</b> definite limits on resources; <b>duration may increase</b> beyond CPM; objective = minimize duration subject to limits. Conditions: Normal vs Crashed (extra equipment, labor, overtime). Resource limits <b>reduce total slack</b>; slack depends on logic + resources; CP may change. Leveling vs allocation: leveling keeps duration, allocation keeps the limit.</p>
+<p><b>Why allocate:</b> finalize schedule at max time/cost efficiency · manage utilization over life · smooth manpower, equipment, materials, subs, information · proper cost estimate/budget · handle resource shortages. <b>Goal:</b> supply field operations so time objectives are met within budget → optimize limited resources via time-constrained vs resource-constrained trade-offs. Project needs: network + resource per activity + bar chart → loading diagram (histogram) + S-curve. Same project: ES ΣR² 743 vs LS 779 (peaks differ, ΣR same 111).</p>
+<p><b>Series method</b> (no interruption once started) vs <b>Parallel</b> (interruption allowed). <b>Series rules each day:</b> EAS = eligible set (all predecessors done) → OSS ordered by: (1) <b>earliest LS</b> (2) tie → <b>shortest duration</b> (3) tie → <b>largest resource</b> (4) tie → input order. Schedule in order while availability allows; others deferred.</p>
+<div class="ex"><b>L10-P1:</b> ES profile ΣR = 127, D = 24 → DR<sub>A</sub> = 5.29; Eff = 672; limit 6 labourers → minimum duration <b>31 days</b>.</div>
+
+<h2>11 · BUDGETING &amp; COST ESTIMATION (L11)</h2>
+<p><b>Budgeting</b> = forecasting what resources, quantities, when, and cost; <b>budget</b> = plan allocating resources to objectives. <b>Direct</b> costs: attributable to one project (labor, material, equipment, subcontractor, permits). <b>Indirect/overhead:</b> shared across projects (administration, office rent, QC, utilities, legal). <b>Fixed:</b> independent of output (PM salary, buying equipment, rent). <b>Variable:</b> vary with volume (materials, fuel, hourly labor). Direct always in estimate; indirect per scope statement.</p>
+<table class="small"><tr><th></th><th>Top-down</th><th>Bottom-up</th></tr>
+<tr><td>How</td><td>Top/middle mgmt estimate overall from experience, split among tasks by lower managers</td><td>Each WBS task estimated by those executing it, sent upward for approval</td></tr>
+<tr><td>+</td><td>Saves lower-mgmt time; flexible</td><td>Ownership, better information, commitment</td></tr>
+<tr><td>−</td><td>Task budgets may have large errors</td><td>Higher spending; may not fit corporate objectives</td></tr></table>
+<p><b>Cost estimation</b> = forecasting financial &amp; other resources to complete the project within scope; decides whether to take the project, sets scope, avoids overruns; <b>iterative</b> (revised as scope/risks firm up). Cost components: Material + Equipment + Labor (direct) + Overhead.</p>
+<div class="f">Budget = direct cost + overhead + contingency. <b>Price = Budget (cost) + Profit.</b> Unit-cost method: Σ(quantity × unit price) per resource → per task → all WBS tasks → + overhead.</div>
+<div class="ex">P1 = <b>26,900 SR</b> (crane 24×500 = 12,000 largest). P2: 1800×1 + 30×1200 = <b>37,800 SR</b>.</div>
+
+<h2>12 · CASH FLOW (L12)</h2>
+<p>Terms: Bid, Tender, Disbursement, <b>Retainage</b> (withheld until completion), Lien, <b>Markup</b>. Net cash flow = cash in − cash out; negative → borrow. <b>Cash in</b> (income, <b>step curve</b>): progress payments for work done + materials stored/prefab. <b>Cash out</b> (expense, <b>S-curve</b>): up-front/start-up costs, direct job costs, overhead &amp; tax.</p>
+<p><b>Reduce negative cash flow:</b> front-end rate loading · faster receipts · schedule at late start · align big material deliveries with pay estimate · delay paying suppliers (hurts confidence) · ↑ markup, ↓ retention · ↑ advance payment · max production · quick claim settlement.</p>
+<div class="f">
+Markup % of <b>cost</b>: Price = Cost(1+M). &nbsp; Markup % of <b>price</b>: Cost = Price(1−M).<br>
+<b>Advance</b> = a% × total price (received at start); <b>Retention</b> = r% × each payment, all returned with last payment.<br>
+<b>Adjusted revenue (each payment) = Monthly revenue × (1 − a − r)</b>; income = adjusted revenue shifted by payment lag.<br>
+Last payment = last adjusted revenue + total retention. Final cumulative income = total price.<br>
+Expense: no payment delay → expense = cost; groups with delays shifted separately (e.g. labor 0, others 1 month). Mid-month linear: (C<sub>n</sub> + C<sub>n+1</sub>)/2.<br>
+<b>Financial charges = A × r/52</b> (A in SR·weeks) or A × r/12 (months). Trapezoid area per period = ½(a+b)·Δt.</div>
+<p><b>Cash flow forecast</b> = future cash-out &amp; cash-in rates and their effect on the balance; checks funds are available; shows negative CF (how to cover) and positive CF (how to use, e.g. fund another contract). <b>Provisions affecting cash-in:</b> advance, progress payments, materials stored on site, final payment, retention. Lump sum final payment = contract price − previous payments; unit price = measured final quantities − previous payments; both include all retainage.</p>
+<p><b>Forecast steps (income):</b> bar chart with value/week → monthly revenue → adjust for advance &amp; retention → cumulative → shift by lag. <b>(Expense):</b> cumulative cost = cumulative revenue × (1−M) → group by payment delay → shift → sum.</p>
+<div class="ex"><b>P1</b> (adv 20%, ret 10%, price/cost 1.1): adjusted 72×0.7 = 50.4; adv 32.2; final 161. <b>P3</b> (cost 92,500, markup 20% → price 111,000; adv 16,650; ret 5,550): adjusted 43×0.8 = 34.4. <b>P4:</b> owner pays 1 month late → negative area 667 → 957, +<b>43.5%</b>.</div>
+<p><b>Contracts:</b> <b>Unit price</b> (quantities × unit prices; final price by measured quantities) · <b>Lump sum / fixed price</b> (scope well defined) · <b>Cost plus</b> (cost + overhead + profit; uncertain scope/resources) · <b>Incentive</b> (fixed-price incentive / cost-reimbursement incentive) · <b>Percentage of construction</b> (engineering fees). <b>Payment requests:</b> unit-price: measured qty × unit price + stored materials − retainage − previous payments. Lump sum: % complete of few work classifications × value + stored − retainage − previous. Cost-plus: vouchers; weekly payroll, monthly other costs + fee share. Final payment includes all retainage.</p>
+
+<h2>13 · TIME CONTROL &amp; UPDATING (L13)</h2>
+<p>Time control = <b>Monitoring</b> (obtain information) + <b>Control</b> (action). <b>Process:</b> establish operational schedule → measure &amp; report → compare actual vs planned → analyze effect on completion/milestones → plan corrective action → implement → update. Schedules: <b>Key dates</b> (milestones for owner/top mgmt) and <b>Detailed</b> (engineers/supervisors; 2 weeks–30 days; critical activities &amp; FF noted).</p>
+<div class="f">Remaining duration = d(1 − P/100) = d(1 − W/T) (straight-line work vs time).</div>
+<p><b>Weekly progress report</b> (started/finished/in progress, % complete, procurement, cutoff date) + <b>field narrative</b>. Analysis: (1) check critical activities (2) check for new CP. <b>Signs of danger:</b> activities fall behind <b>LS</b> · resource delays · durations underestimated · logic change needed. Small delays within contingency → no action; else time-reduction; periodic meetings.</p>
+<p><b>Network updating:</b> effect of deviations &amp; changes on remaining work; recompute times/floats. Inputs: added/deleted activities, resource/delivery changes, logic changes, new remaining durations, scope changes.</p>
+<div class="t"><b>Updating rules:</b> time now = report day. Completed → drop/0. <b>In progress → ES = report day, D = remaining</b> (EF = ES + remaining). “Will not start until morning of day x” → ES = x − 1; “until end of day x” → ES = x; “ready at beginning of week x” → ES = x − 1. Scope +50% → D × 1.5. Not-started activities keep logic; recompute forward/backward.</div>
+<div class="ex"><b>L13-P1</b> (day 15): E 15-3-18, D 15-2-17, F ES 21 (can't start until morning of 22), Z 6 d, X 15 d → new finish <b>50</b>.</div>
+
+<h2>14 · COST CONTROL / EARNED VALUE (L14)</h2>
+<p>Status needs <b>cost + schedule together</b> (low spending may just mean behind schedule). CPM can also serve as a cost-monitoring system; cost–schedule integration formalized by US defense agencies in the 1960s. Aims: find overrun work types, forecast final cost, unit-cost trends, update company database. Basis = bid estimate; covers labor, equipment, materials, site overheads.</p>
+<div class="f">
+<b>BCWS = PV</b> (budgeted cost of work scheduled) · <b>BCWP = EV</b> (budgeted cost of work performed = % complete × activity budget) · <b>ACWP = AC</b> (actual cost).<br>
+% complete = (projected duration − remaining)/projected duration (or units done/total).<br>
+<b>CV = BCWP − ACWP</b> (&gt;0 under budget) · <b>SV = BCWP − BCWS</b> (&gt;0 ahead) · <b>CPI = BCWP/ACWP</b> (&gt;1 under budget) · <b>SPI = BCWP/BCWS</b> (&gt;1 ahead) · % over/underrun = (BCWP − ACWP)/BCWP.<br>
+<b>BAC = BCWS<sub>end</sub></b> = Σ budgets · <b>EAC = (ACWP/BCWP) × BAC = BAC/CPI</b> or EAC = ACWP + (BAC − BCWP)/CPI · <b>ETC = EAC − ACWP</b> · <b>VB = EAC − BAC</b> (+ over budget, − under).<br>
+Time behind (units) = (scheduled units − done units)/productivity.</div>
+<p class="t"><b>Trap:</b> BCWS uses <i>planned</i> fraction (elapsed/planned duration); BCWP uses <i>actual</i> % complete (elapsed/new projected duration). ES schedule spends money earlier than LS schedule (same final total).</p>
+<div class="ex"><b>P2</b> (800 units × 12 SR, 100/day): day 3 BCWP 3000, BCWS 3600, ACWP 3600 → CV −600, SV −600, EAC 11,520, 0.5 day behind. Day 6 to date: 6840/7200/7300 → CV −460, SV −360, EAC 10,246, 0.3 day behind. <b>P3</b> (wk 10): BCWS 93,500; BCWP 85,400; ACWP 90,400 → CV −5000, SV −8100, BAC 155,000, EAC 164,075, ETC 73,675. <b>P4:</b> BCWP 30,700, ACWP 30,400 → CV +300; BAC 54,000; EAC 53,472 (under budget).</div>
+
+<h2>15 · TIME–COST TRADE-OFF / CRASHING (L15)</h2>
+<p><b>Why shorten:</b> avoid penalties · earn incentives · beat competition · free resources · cut indirect cost · better weather. <b>How:</b> reduce scope/quality · add resources · concurrency · substitution. <b>Methods:</b> overtime (higher rate, lower productivity) · hiring/subcontracting (overcrowding, learning curve) · advanced technology. Resources and duration are <b>not</b> inversely proportional (1 man × 16 wk ≠ 16 men × 1 wk).</p>
+<p><b>Direct cost ↑</b> when duration ↓; <b>indirect cost</b> steady per time unit, total ↑ with duration. Total = direct + indirect → U-shaped → <b>optimum duration</b> at minimum total.</p>
+<div class="f"><b>Cost slope = (Crash cost − Normal cost)/(Normal time − Crash time)</b> (e.g. (34k−30k)/(3−1) = 2000/wk).<br>
+<b>Nil = Min(crash limit, free float of non-critical activities in parallel paths competing to become critical)</b>.<br>
+Cycle cost = slope × days; new direct = old + cycle cost; total = direct + indirect/day × duration.</div>
+<p><b>Algorithm:</b> normal duration, cost, CP → cost slopes → crash cheapest critical activity by Nil → when several CPs: crash an activity common to all, <b>or</b> one per path (combined slope) — choose cheapest → each cycle compute duration &amp; cost → stop when no further shortening → add indirect → optimum = min total. Large networks: ignore activities with TF &gt; required reduction. Don't keep crashing a path that is no longer critical. An activity with crash time = normal (slope “**”) can't be crashed.</p>
+<div class="ex"><b>P2:</b> 22 → 17 d: C(2)@50 → A(1)@70 → D+F(1)@120 → H(1)@150; cost 3050 → <b>3490</b>. <b>P3</b> (indirect 125/wk): G 2@60 → I 2@75 → A 2@100 → G+H 2@100 → B+C 2@350; totals 43875, 43745, 43645, 43595, <b>43545 (51 wk optimum)</b>, 43995 (49). <b>Homework</b> (return 110/day): paths A-D-H 20, B-E-H 20, B-F-I 18, C-G-I 15; slopes A50 C50 D25 E50 F100 H100 I25 (B, G fixed). D+E −2 @75 (Nil 2) → 18; D+E+I −1 @100 → 17; next H+I @125 &gt; 110 → stop. <b>Compress 3 days</b>, cost 250, return 330, net +80.</div>
+
+<h2>16 · PAST FINAL 1447H – ANSWER KEY</h2>
+<table class="small" style="break-inside:auto"><col style="width:5%"><col style="width:12%"><col>
+<tr><th>Q</th><th>Ans</th><th>Why</th></tr>
+<tr><td>1</td><td>c</td><td>Matrix: report to project + functional manager</td></tr>
+<tr><td>2</td><td>c</td><td>Execution phase produces deliverables + time/cost/quality control</td></tr>
+<tr><td>3</td><td>b</td><td>Defining activities → WBS</td></tr>
+<tr><td>4</td><td>c</td><td>Bar chart = simple, rapid visual</td></tr>
+<tr><td>5</td><td>b 3</td><td>ES<sub>D</sub> = max(EF<sub>A</sub>=2, EF<sub>B</sub>=3) = 3</td></tr>
+<tr><td>6</td><td>a 1</td><td>D critical → LF<sub>A</sub> = LS<sub>D</sub> = 3; TF = 3 − 2</td></tr>
+<tr><td>7</td><td>d 13</td><td>A 0–5; B (SS2) 2–6; C (FS0) 6–16; D (FF3): EF = 19 → ES = 13</td></tr>
+<tr><td>8</td><td>c 8000</td><td>0.35(60k) − 0.65(20k)</td></tr>
+<tr><td>9</td><td>c</td><td>Insurance = transference</td></tr>
+<tr><td>12</td><td>c 0.64</td><td>ΣR = 52, D = 9 → DR<sub>A</sub> = 5.78; I<sub>C</sub> = 5.78/9</td></tr>
+<tr><td>13</td><td>d</td><td>P,Q LS 2 &lt; R LS 3; P(4)+Q(3) = 7 ≤ 8; R(5) deferred</td></tr>
+<tr><td>16</td><td>c</td><td>Baseline = Y = 50,600 (crane 12,000 + labor 800 both); X = 56,200</td></tr>
+<tr><td>17</td><td>a</td><td>Updating: effect on project duration</td></tr>
+<tr><td>18</td><td>d</td><td>All are signs of danger</td></tr>
+<tr><td>19</td><td>c 11</td><td>J ready beginning of wk 10 → ES 9, EF 9 + 2 = 11</td></tr>
+<tr><td>21</td><td>a 27</td><td>G can't start until end of day 23 → 23 + 4</td></tr>
+<tr><td>22</td><td>c 19</td><td>F in progress at beginning of day 20 → ES = 19 (EF 26)</td></tr>
+<tr><td>23</td><td>d 27</td><td>K = max(EF<sub>F</sub> 26, EF<sub>G</sub> 27)</td></tr>
+<tr><td>24</td><td>c 25%</td><td>Price 80, cost 38 + 26 = 64 → 16/64</td></tr>
+<tr><td>25</td><td>c 33</td><td>Adv 12 = 15%, ret 8 = 10% → 44 × 0.75</td></tr>
+<tr><td>26</td><td>b 35</td><td>36 × 0.75 = 27 + retention 8</td></tr>
+<tr><td>27</td><td>c 51</td><td>(38 + 64)/2</td></tr>
+<tr><td>28</td><td>b −52</td><td>Income 12 − expenses 64 (before payment)</td></tr>
+<tr><td>29</td><td>c 16</td><td>80 − 64</td></tr>
+<tr><td>33</td><td>b 30</td><td>Markup 5% × 15M = 750,000 ÷ 25,000/day</td></tr>
+<tr><td>41</td><td>c</td><td>13,949.74 (marked in source; data table missing)</td></tr>
+<tr><td>44</td><td>d</td><td>Paths A-D 14, A-E 12, B-E 16, B-F 15, C-F 10. B −2 (Nil = float of A-D = 2, 120) → B-E = A-D = 14 → B+D −1 (85 &lt; D+E 100 &lt; A+B 110)</td></tr>
+<tr><td>45</td><td>a 140</td><td>B-C-D-E 140; B-F-E 130; A 120</td></tr>
+<tr><td>46</td><td>c D</td><td>Slopes on CP: D 60 cheapest; Nil = min(10, float 10) = 10</td></tr>
+<tr><td>47</td><td>b 2</td><td>B-C-D-E = B-F-E = 130</td></tr>
+<tr><td>48</td><td>b E</td><td>E common, 120 (cheaper than B 200 or C+F, D+F); Nil 10</td></tr>
+<tr><td>49</td><td>c 3</td><td>Both paths + A = 120</td></tr>
+<tr><td>50</td><td>a A+B</td><td>E exhausted; must cut A + common B</td></tr>
+<tr><td>51</td><td>d 5</td><td>B limit 20 → 15</td></tr>
+<tr><td>52</td><td>c 130</td><td>Totals: 140 = 62,300; <b>130 = 61,900</b>; 120 = 62,100; 115 = 63,100 (E costs 120 &gt; 100 indirect)</td></tr>
+</table>
+<p class="small"><i>Not in extracted file:</i> Q10, 11, 14, 15, 20, 30–32; data for Q34–43 (EV problem: use BCWP, BCWS, CPI, SPI, BAC, EAC, VB formulas from §14).</p>
+
+<h2>17 · QUICK DECISION RULES</h2>
+<ul class="small">
+<li>Merge → take <b>max</b> (forward); burst → take <b>min</b> (backward). Critical = least TF.</li>
+<li>FF ≤ TF; FF of last activity before End = TF. FF depends on successors' ES only.</li>
+<li>Leveling: duration fixed, minimize ΣR², shift right only (Burgess). Allocation: limit fixed, duration may grow; series priority LS → D → R → order.</li>
+<li>PERT confidence: 99.7% → /6, 95% → /3.2, 90% → /2.3. Sum <b>variances</b>, not SDs.</li>
+<li>EV: positive variance / index &gt; 1 = good. EAC &gt; BAC → over budget.</li>
+<li>Cash: retention returned with last payment; adjusted = monthly × (1 − adv − ret).</li>
+<li>Crash only if cost slope &lt; indirect saving per period (for optimum total cost).</li>
+<li>Updating: in-progress ES = report time; “end of day x” = x; “morning/beginning of day x” = x − 1.</li>
+</ul>
+</div></body></html>
